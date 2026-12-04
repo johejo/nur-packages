@@ -10,19 +10,19 @@
 }:
 
 let
-  version = "2026.11.14";
+  version = "2026.12.3";
   sources = {
     aarch64-darwin = fetchurl {
       url = "https://github.com/jdx/mise/releases/download/v${version}/mise-v${version}-macos-arm64.tar.gz";
-      hash = "sha256-dv8onl7y/97sVK11J1eV0+BWmct0ufL2VmUtPR3dfRE=";
+      hash = "sha256-Ez+4j1MOs6Pip2N/WlaMfqW2g8eknzkb45/Lj0s+mMc=";
     };
     x86_64-linux = fetchurl {
       url = "https://github.com/jdx/mise/releases/download/v${version}/mise-v${version}-linux-x64.tar.gz";
-      hash = "sha256-QqP/UcJLQxXWeaB7vFmOKZ3aEv6g38DW+QpUNJWDSDE=";
+      hash = "sha256-a/gfO1aX6Er5Z6qU686cyEjvXxl1IW8ZwfIRxvR2oXI=";
     };
     aarch64-linux = fetchurl {
       url = "https://github.com/jdx/mise/releases/download/v${version}/mise-v${version}-linux-arm64.tar.gz";
-      hash = "sha256-av1Teznisf5llNREgxgpPX6MhUacu1GmoBsopvJvuvU=";
+      hash = "sha256-piM/wqC+x0nxDFeMVlwcWmQYs06QVyS2cSiPaas90h0=";
     };
   };
 in

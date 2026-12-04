@@ -10,19 +10,19 @@
 }:
 
 let
-  version = "0.7.4";
+  version = "0.7.5";
   sources = {
     aarch64-darwin = fetchurl {
       url = "https://github.com/ushironoko/octorus/releases/download/v${version}/octorus-${version}-aarch64-apple-darwin.tar.gz";
-      hash = "sha256-6LcXZDuF1fRVkLfIhyyvDdzN5I+AUuwrCA5JEIScPMk=";
+      hash = "sha256-i9rXMjlct5SoyNAUauD7HWioVYWN/QLAi0C0sjvjvzw=";
     };
     x86_64-linux = fetchurl {
       url = "https://github.com/ushironoko/octorus/releases/download/v${version}/octorus-${version}-x86_64-unknown-linux-gnu.tar.gz";
-      hash = "sha256-I+5/tOMFBFHuLCnVj1Fg4+1+S8dKSiLWFYr1tYDaUSo=";
+      hash = "sha256-rXod5trPJn7VhxdBCDHPPJeq/fvNvbet5pyVgaUl32s=";
     };
     aarch64-linux = fetchurl {
       url = "https://github.com/ushironoko/octorus/releases/download/v${version}/octorus-${version}-aarch64-unknown-linux-gnu.tar.gz";
-      hash = "sha256-yAczrnYIL7jPWxpwdzQVR16wVqWnMnROSXKhYth9iik=";
+      hash = "sha256-ebX9ErZ89QF/g5Z9StylqKqOoUIYQDbPnzQlhAwH3q0=";
     };
   };
 in

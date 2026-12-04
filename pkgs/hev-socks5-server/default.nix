@@ -9,12 +9,12 @@
 
 stdenv.mkDerivation rec {
   pname = "hev-socks5-server";
-  version = "2.13.1";
+  version = "2.14.0";
   src = fetchgit {
     url = "https://github.com/heiher/hev-socks5-server.git";
     rev = version;
     fetchSubmodules = true;
-    hash = "sha256-DvG2w5aKKes33Wj/b8SLjv5+C+k3Q2Ro37JgAyqMibw=";
+    hash = "sha256-QtSMOqeCI98yRJliaSyuG1VWDiyMmu3dzoRnTrXvKRo=";
   };
 
   enableParallelBuilding = true;

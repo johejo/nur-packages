@@ -12,12 +12,12 @@
 
 buildNpmPackage rec {
   pname = "confluence-cli";
-  version = "2.31.3";
+  version = "2.31.4";
   src = fetchFromGitHub {
     owner = "pchuri";
     repo = "confluence-cli";
     tag = "v${version}";
-    hash = "sha256-sR3rz6k/TS5TlSKKb45lLsEyfQL/dShVk7LXpQvcBUI=";
+    hash = "sha256-nJWbPDOiIyEQ8krdsEmHvCiPtPikwFWDP5Kr+Z9JBek=";
   };
 
   postPatch = ''

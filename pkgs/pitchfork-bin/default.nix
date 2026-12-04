@@ -10,19 +10,19 @@
 }:
 
 let
-  version = "2.36.0";
+  version = "2.37.0";
   sources = {
     aarch64-darwin = fetchurl {
       url = "https://github.com/jdx/pitchfork/releases/download/v${version}/pitchfork-aarch64-apple-darwin.tar.gz";
-      hash = "sha256-+FqFXoFN1ZGOqVXZNFlLLTcD/QZsCHv2u1rdl9WdruQ=";
+      hash = "sha256-W8kq2k0ebCBVtzkp3fHrjyy++f9tMDVVyiRL5TEL+kE=";
     };
     x86_64-linux = fetchurl {
       url = "https://github.com/jdx/pitchfork/releases/download/v${version}/pitchfork-x86_64-unknown-linux-gnu.tar.gz";
-      hash = "sha256-VeErlGfYbZrtpGjlhtYDohB5Yt4DBdySyf6Et6OzWhc=";
+      hash = "sha256-I9N80dZOx5D/D063aJEBYzeWSwnO3lZAmAr1WKsz1FU=";
     };
     aarch64-linux = fetchurl {
       url = "https://github.com/jdx/pitchfork/releases/download/v${version}/pitchfork-aarch64-unknown-linux-gnu.tar.gz";
-      hash = "sha256-Asq9z2Tf2R1jg2TZYfqSz+EAXxIDjBHvVjUtY3gXSMU=";
+      hash = "sha256-SFuhUqI4J+KUtxgj+CxWlnEQbIj5Is82oSDO9iuNMhM=";
     };
   };
 in

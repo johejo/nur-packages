@@ -13,19 +13,19 @@
 
 let
   installShellCompletions = stdenvNoCC.buildPlatform.canExecute stdenvNoCC.hostPlatform;
-  version = "1.3.41-stable";
+  version = "1.3.42-stable";
   sources = {
     aarch64-darwin = fetchurl {
       url = "https://acli.atlassian.com/darwin/${version}/acli_${version}_darwin_arm64.tar.gz";
-      hash = "sha256-LoWReMa1B5N04opIb54R04qULPtJRX9gq3bQQUZRiRI=";
+      hash = "sha256-r5hrTrzZvMPGBRW2CzBX964R6ROd7nJQLUYZLGpa/54=";
     };
     x86_64-linux = fetchurl {
       url = "https://acli.atlassian.com/linux/${version}/acli_${version}_linux_amd64.tar.gz";
-      hash = "sha256-+8jNX6FHbfoEXqkdJZFX05EOa4tG7r574tQ9m9zWlUE=";
+      hash = "sha256-FA0KOmiM7H4aogmjWSsSlmnOmDEJ2gY8NTm0qTACGWc=";
     };
     aarch64-linux = fetchurl {
       url = "https://acli.atlassian.com/linux/${version}/acli_${version}_linux_arm64.tar.gz";
-      hash = "sha256-j8dhddKx4R+bmoFxYMURFdAj/KxUigQewcxqTHOsF7o=";
+      hash = "sha256-U0JBjoibX5D31vfGbsuASfPSQp6t2/CRPLeGghOQELc=";
     };
   };
 in

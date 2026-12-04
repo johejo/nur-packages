@@ -11,12 +11,12 @@
 
 buildNpmPackage rec {
   pname = "jira-cli";
-  version = "3.0.4";
+  version = "3.2.0";
   src = fetchFromGitHub {
     owner = "pchuri";
     repo = "jira-cli";
     tag = "v${version}";
-    hash = "sha256-qXzvbMnXMaDuMmKJNT2pcI/8XhPSq7Cd0NTxZGr89Bg=";
+    hash = "sha256-JNICVz44oGhHzs8SrmPU0GKeI1HYHW1o10fEGAflKv8=";
   };
 
   postPatch = ''

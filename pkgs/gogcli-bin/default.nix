@@ -10,19 +10,19 @@
 
 let
   installShellCompletions = stdenvNoCC.buildPlatform.canExecute stdenvNoCC.hostPlatform;
-  version = "0.48.1";
+  version = "0.48.2";
   sources = {
     aarch64-darwin = fetchurl {
       url = "https://github.com/steipete/gogcli/releases/download/v${version}/gogcli_${version}_darwin_arm64.tar.gz";
-      hash = "sha256-77VvJAD89qfyWuOKHhZftPn1/X97GOdrTAuCweNbgC8=";
+      hash = "sha256-ZEA+mXHEmuZPYtr+dKSQ2Mb+tssauvap0BgLuuElEj4=";
     };
     x86_64-linux = fetchurl {
       url = "https://github.com/steipete/gogcli/releases/download/v${version}/gogcli_${version}_linux_amd64.tar.gz";
-      hash = "sha256-3NlW4J0SIqB8EwTYNvis1VJmsvokHvRmWAztagJFPXI=";
+      hash = "sha256-x7NoEVUmBHFABokaWFb+uM+5i1gOml7sGIi1VKzFy6E=";
     };
     aarch64-linux = fetchurl {
       url = "https://github.com/steipete/gogcli/releases/download/v${version}/gogcli_${version}_linux_arm64.tar.gz";
-      hash = "sha256-wJH6IBTcPVYIrO9NCfs7tKPrceTP+Ji16t3ZcDWZ5Fw=";
+      hash = "sha256-HG42qraRkQ5+siCYyr6HCPzDwLvYi3JU/FDfzLAWNVM=";
     };
   };
 in
