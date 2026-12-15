@@ -9,19 +9,19 @@
 }:
 
 let
-  version = "1.9.1";
+  version = "1.10.0";
   sources = {
     aarch64-darwin = fetchurl {
       url = "https://github.com/grafana/gcx/releases/download/v${version}/gcx_${version}_darwin_arm64.tar.gz";
-      hash = "sha256-KZGyIXq9OXxKQSbv+gBspYRbIQvQ6QedPYPFTL3uPJg=";
+      hash = "sha256-eePTJKuGLHwYsyrxQSFsq84FLAUbWdOzg7TF3qEEjis=";
     };
     x86_64-linux = fetchurl {
       url = "https://github.com/grafana/gcx/releases/download/v${version}/gcx_${version}_linux_amd64.tar.gz";
-      hash = "sha256-xAwlDRDffnlV3CdtHEfzKVYKaMN3Sqji+07RAwi1dlE=";
+      hash = "sha256-bScy5ld6ErJL3bRQk2XdZwOaKnZ+XF5Q606RXkrRk9o=";
     };
     aarch64-linux = fetchurl {
       url = "https://github.com/grafana/gcx/releases/download/v${version}/gcx_${version}_linux_arm64.tar.gz";
-      hash = "sha256-5eHgluhjrcvt4wzqGz//HaFwp7uB1bT2emanvUUrj34=";
+      hash = "sha256-fBcQCJe/6pmWMF9xpbz1Dqzmp7n7PvkAsQLcTe+x5/M=";
     };
   };
 in

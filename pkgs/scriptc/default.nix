@@ -14,7 +14,7 @@
 }:
 
 let
-  version = "0.5.0";
+  version = "0.5.2";
   npmTarball =
     name: hash:
     fetchurl {
@@ -22,19 +22,19 @@ let
       inherit hash;
     };
   sources = {
-    aarch64-darwin = npmTarball "cli-darwin-arm64" "sha256-tNuIBOtGwuGfPShLetxspWdGkTAiK0UNqC+yLR5zlKs=";
-    x86_64-linux = npmTarball "cli-linux-x64-gnu" "sha256-ldrWH+cltc8pKW2mdte6autsuAgej1FZfc8tcF+jQSA=";
-    aarch64-linux = npmTarball "cli-linux-arm64-gnu" "sha256-VLCSg4pqIK+vtLLuTKs5c/uXe/mT5gcFnE65lmFeO8g=";
+    aarch64-darwin = npmTarball "cli-darwin-arm64" "sha256-j34fDbSZZyuNO63XkMe7ii1hNnNTeQ3ouvKRDySkYEA=";
+    x86_64-linux = npmTarball "cli-linux-x64-gnu" "sha256-r2FosQIR0pDu028apJCTwa/enfOiPiZHyx6e6KrwUFo=";
+    aarch64-linux = npmTarball "cli-linux-arm64-gnu" "sha256-88UTGhYNT34oWzMdsoNL+sJEyxNz++qqh+rjiRw8T7M=";
   };
   llvmSources = {
-    aarch64-darwin = npmTarball "llvm-darwin-arm64" "sha256-VdO4/8puhTVkloVYKXcIHfA//mw8pnf8X9VrHYjv7Ro=";
-    x86_64-linux = npmTarball "llvm-linux-x64-gnu" "sha256-ch2CyO6olrf5LkqRJn6NA11VkoG+PbiYSeFp3dgJ/Ic=";
-    aarch64-linux = npmTarball "llvm-linux-arm64-gnu" "sha256-RFKMiQU71bEtYK095WJQtI+75+WSwdSzK4bknWervgU=";
+    aarch64-darwin = npmTarball "llvm-darwin-arm64" "sha256-BuhZfH+FyYEg3QER1L16v4myuuX4Z9AogQmcfnWBAIY=";
+    x86_64-linux = npmTarball "llvm-linux-x64-gnu" "sha256-4QMVgwUx0qwN5aJYX8YWXEVPSe7XPO0d2RT7+4o7Zq8=";
+    aarch64-linux = npmTarball "llvm-linux-arm64-gnu" "sha256-E1ygTh08HxMD4MPm2CedzsMudOgxykLIzJORzvwliU4=";
   };
   runtimeSources = {
-    aarch64-darwin = npmTarball "runtime-darwin-arm64" "sha256-5Yigh19XowhV6wddVDySonQDO69knuv/WpIIXVizMbk=";
-    x86_64-linux = npmTarball "runtime-linux-x64-gnu" "sha256-oU6e4qlb4kIGEmmXJrvawTL+BWmIpirUtI4qpsVxCjo=";
-    aarch64-linux = npmTarball "runtime-linux-arm64-gnu" "sha256-3DaRVwoD4I63J/NK89e1gOxo2B6tMFGbjL1MgteREmw=";
+    aarch64-darwin = npmTarball "runtime-darwin-arm64" "sha256-94oPc58YtRyvGQggaFgRFceEyyJXJfPT6INHPpD7SNA=";
+    x86_64-linux = npmTarball "runtime-linux-x64-gnu" "sha256-6gSrnGR43WoZUSmkS+Gut9io0KSAm0+QkWZb7g/pY9k=";
+    aarch64-linux = npmTarball "runtime-linux-arm64-gnu" "sha256-gUgjvv6ntqf2srHiJJBH4jKW50Md+Do715oFiigjfis=";
   };
 in
 stdenvNoCC.mkDerivation {

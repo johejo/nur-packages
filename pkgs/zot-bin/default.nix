@@ -9,19 +9,19 @@
 }:
 
 let
-  version = "2.1.23";
+  version = "2.1.24";
   sources = {
     aarch64-darwin = fetchurl {
       url = "https://github.com/project-zot/zot/releases/download/v${version}/zot-darwin-arm64";
-      hash = "sha256-RVj9iDALRaaUsdCWybP50RYGB/BkNUz7PGQ7zhkiv9A=";
+      hash = "sha256-TD9o7Xg67naLylIpPbnmu4t4E818sWGnl3AjA3s0rO8=";
     };
     x86_64-linux = fetchurl {
       url = "https://github.com/project-zot/zot/releases/download/v${version}/zot-linux-amd64";
-      hash = "sha256-H2urC57uQm0Hhd5wH/UQ31wCvbjXKHSUpYJjSr/F1jg=";
+      hash = "sha256-dJLoNoPtdOxcobYiF6ltDx7SgbeNEySfq//tTU2rsfo=";
     };
     aarch64-linux = fetchurl {
       url = "https://github.com/project-zot/zot/releases/download/v${version}/zot-linux-arm64";
-      hash = "sha256-tm2QxGQRc8EuWvkTV7I9cWs0Uiiwk78Mc7W51R1swf8=";
+      hash = "sha256-J0spmf5YTUSovQBK1gRQFB0H7b6HY92EDl2qF9xXduQ=";
     };
   };
 in

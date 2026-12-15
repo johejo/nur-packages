@@ -11,20 +11,20 @@
 }:
 
 let
-  version = "1.87.0";
+  version = "1.88.0";
   majorVersion = lib.versions.major version;
   sources = {
     aarch64-darwin = fetchurl {
       url = "https://downloads.wiz.io/v${majorVersion}/wizcli/${version}/wizcli-darwin-arm64";
-      hash = "sha256-7LFtN3BQYlGqEBe/a0apoo8yRTFMZq26l/9d27+WsXI=";
+      hash = "sha256-rToWfouvh3xt95GCG7ggHWUr5nXoNvJlizDLEJHLoGI=";
     };
     x86_64-linux = fetchurl {
       url = "https://downloads.wiz.io/v${majorVersion}/wizcli/${version}/wizcli-linux-amd64";
-      hash = "sha256-79PsJj26PN1bp5T0lRVslIYJPiKklwo+s+HAvCldv60=";
+      hash = "sha256-k3T5PH0u1quZBYE2kh5owZcc1dImgBbIeJox+EQfYxc=";
     };
     aarch64-linux = fetchurl {
       url = "https://downloads.wiz.io/v${majorVersion}/wizcli/${version}/wizcli-linux-arm64";
-      hash = "sha256-ejIfO5RDRTnLAgaJ+7Q7uUGnBRuT8SBa6LAwSkawclA=";
+      hash = "sha256-A0BKDF7VNwkH8nKCI23BAXop/15bC5o5acBVbjfOVRk=";
     };
   };
 in
