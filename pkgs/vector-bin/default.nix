@@ -8,19 +8,19 @@
 }:
 
 let
-  version = "0.63.0";
+  version = "0.64.0";
   sources = {
     aarch64-darwin = fetchurl {
       url = "https://github.com/vectordotdev/vector/releases/download/v${version}/vector-${version}-arm64-apple-darwin.tar.gz";
-      hash = "sha256-nuaEJpQXVbdMUDP9rSfodITQxNpgfF9Bs3lmD6Lp2x8=";
+      hash = "sha256-KheUIga7zzSYZakv6Jdl6vLbHBBgWNm0Z1TiPA501oo=";
     };
     x86_64-linux = fetchurl {
       url = "https://github.com/vectordotdev/vector/releases/download/v${version}/vector-${version}-x86_64-unknown-linux-musl.tar.gz";
-      hash = "sha256-9p1BLayoPrS9e/VhySICst3ykSOodmQShmo9OpoR8s8=";
+      hash = "sha256-H2hssKN2XPFgPmUggFuBAXYDB6IdD+WsxQN3fo/aV6M=";
     };
     aarch64-linux = fetchurl {
       url = "https://github.com/vectordotdev/vector/releases/download/v${version}/vector-${version}-aarch64-unknown-linux-musl.tar.gz";
-      hash = "sha256-rsCFXAfVlGOf+2WGQOSuDv4v7D27mkAsSViH9OqwvXY=";
+      hash = "sha256-O+b4GF1zXXQBNANiCxHIq8GvL6fH6/DaQIHcJDiSKYI=";
     };
   };
 in

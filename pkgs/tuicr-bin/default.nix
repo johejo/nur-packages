@@ -8,19 +8,19 @@
 }:
 
 let
-  version = "0.30.0";
+  version = "0.31.0";
   sources = {
     aarch64-darwin = fetchurl {
       url = "https://github.com/agavra/tuicr/releases/download/v${version}/tuicr-${version}-aarch64-apple-darwin.tar.gz";
-      hash = "sha256-CC63HLnWUT9H2VcZdfMahDGLwIiTowbREBEu5u2r0nY=";
+      hash = "sha256-KVcwOl0hAck75s+/QI43gycYIN+mcdp0bqpn9pAM5T8=";
     };
     x86_64-linux = fetchurl {
       url = "https://github.com/agavra/tuicr/releases/download/v${version}/tuicr-${version}-x86_64-unknown-linux-musl.tar.gz";
-      hash = "sha256-u9ejWMhFBhMXc1m/vMS9u6aMmINTEcXkJAU6AFYQydI=";
+      hash = "sha256-gXEwi0ckTooHLBOSK7YsV7+epGFJ0U8RJ4Ah6SPalq4=";
     };
     aarch64-linux = fetchurl {
       url = "https://github.com/agavra/tuicr/releases/download/v${version}/tuicr-${version}-aarch64-unknown-linux-musl.tar.gz";
-      hash = "sha256-Aa1zv7/pV3CcTo2DTZiPkDFZuU4Fl80UdYEQoOPokSc=";
+      hash = "sha256-rK+0mEPf6Gu3MnpePQhrxLKnDuLb1uqwjr06FZJHu1o=";
     };
   };
 in

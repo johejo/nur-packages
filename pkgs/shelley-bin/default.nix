@@ -11,19 +11,19 @@
 }:
 
 let
-  version = "0.2168.972426731";
+  version = "0.2219.961667120";
   sources = {
     aarch64-darwin = fetchurl {
       url = "https://github.com/boldsoftware/shelley/releases/download/v${version}/shelley_darwin_arm64";
-      hash = "sha256-mYpCx9Ncja8h127YJOPJrufl27JA59JQ0Njc3Qli30Y=";
+      hash = "sha256-tpi2rCDsrW2OBhv++djL7wIFDbHMEecdhm/5INbZKIM=";
     };
     x86_64-linux = fetchurl {
       url = "https://github.com/boldsoftware/shelley/releases/download/v${version}/shelley_linux_amd64";
-      hash = "sha256-lDY9nRYOGke8aZidvXwmR2Ct67ERJSw49ZgdppfeYbM=";
+      hash = "sha256-UxDypPy3b1Bmg77+w6DMU+2+qa75a8VTvqEvnd3NQRs=";
     };
     aarch64-linux = fetchurl {
       url = "https://github.com/boldsoftware/shelley/releases/download/v${version}/shelley_linux_arm64";
-      hash = "sha256-uFXzpLc0PsuXtXjFfJuufMdSDTf7W/EyX3KsncE+Vfc=";
+      hash = "sha256-Ub9XI3fZ/f/CK11lAdIV0t4BD6IcwHQhxblDb5juxJY=";
     };
   };
 in

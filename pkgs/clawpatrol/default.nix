@@ -11,12 +11,12 @@
 }:
 
 let
-  version = "0.5.15";
+  version = "0.5.16";
   src = fetchFromGitHub {
     owner = "denoland";
     repo = "clawpatrol";
     tag = "v${version}";
-    hash = "sha256-PMKuZdGCHeo7pobapGNAVVO0XwFHI1Y0hiE7bddV3CY=";
+    hash = "sha256-NxiHxFf7LXau2UvuOGE8HHkNSxdhA9n7CVCUQPY3/j4=";
   };
   denoDepsFor =
     system:
@@ -82,7 +82,7 @@ buildGoModule rec {
 
   patches = [ ./env-pushdown-fetcher-darwin.patch ];
 
-  vendorHash = "sha256-vtDa4OToQMp/9648gS5qlwMkTDtwiw24KOsn/hkJE8w=";
+  vendorHash = "sha256-w9Nvj2bLITgCWyIHPHCmjeIn9oizOkFdl2WoZgY1Lbw=";
 
   nativeBuildInputs = [ deno ];
 

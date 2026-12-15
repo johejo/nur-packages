@@ -8,19 +8,19 @@
 }:
 
 let
-  version = "0.5.15";
+  version = "0.5.16";
   sources = {
     aarch64-darwin = fetchurl {
       url = "https://github.com/denoland/clawpatrol/releases/download/v${version}/clawpatrol-darwin-arm64";
-      hash = "sha256-ewVCkMP5vqYO0Kx6Jn5RnSU5ky9eHx89tKNZCBywrIg=";
+      hash = "sha256-GcplrWIQ5vbZIhs1khAOyFdPvn2MzqOiJvvg+ebtSL0=";
     };
     x86_64-linux = fetchurl {
       url = "https://github.com/denoland/clawpatrol/releases/download/v${version}/clawpatrol-linux-amd64";
-      hash = "sha256-3GisP2thD1GARQKp++dTUCSY4+gr44HRIN8DnyYqVGw=";
+      hash = "sha256-UzjETc/jwFmwHmQjP6W9lEDYCq7NjSjeKyxh+WkmdAc=";
     };
     aarch64-linux = fetchurl {
       url = "https://github.com/denoland/clawpatrol/releases/download/v${version}/clawpatrol-linux-arm64";
-      hash = "sha256-NMo/JNk5PVaHSZU0r7rtRW8IXYDK1xNzLNJRZBODhms=";
+      hash = "sha256-zeboswBJsqgklIfXHqApJx6Kj+4DxVdW9PtHSZa+qQg=";
     };
   };
 in
